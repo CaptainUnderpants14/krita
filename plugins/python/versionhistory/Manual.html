@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>Version History Manual</title>
+</head>
+<body>
+
+<h1 id="version-history">Version History</h1>
+<p>Keeps earlier versions of your paintings on your own computer. Every time you save a <code>.kra</code> file, a version is recorded. A version stores only the parts of the painting that changed, so a long history usually takes less space than one extra copy of the file. Nothing is uploaded, and no extra files appear next to your artwork.</p>
+
+<h2 id="basic-usage">Basic Usage</h2>
+<p>Go to <strong>Settings → Dockers → Version History</strong>, open a painting and save it as usual.</p>
+<ul>
+<li><strong>Saving normally</strong> adds a version if anything in the painting changed. Saving without changes and exporting add nothing.</li>
+<li><strong>Save Version…</strong> records the painting as it is right now and lets you name it. It does not save or change your file.</li>
+<li><strong>Open</strong> (or a double-click) opens the selected version as a new, unsaved painting. Your current painting is not touched.</li>
+<li><strong>Rename…</strong> names a version. Named versions are shown in bold and are never removed by Clean Up.</li>
+<li><strong>Delete…</strong> deletes the selected versions and frees their disk space right away.</li>
+<li><strong>Clean Up…</strong> removes older unnamed versions. It keeps the latest version, every named version, everything from the last 24 hours, one version per day for 30 days, and one per week before that. Nothing is ever removed automatically.</li>
+</ul>
+
+<h2 id="where-versions-are-kept">Where versions are kept</h2>
+<p>All versions are in one file, <code>version-history/history.db</code>, in Krita's resource folder (<strong>Settings → Manage Resources → Open Resource Folder</strong>). Each painting carries its own ID inside the <code>.kra</code> file, so its history follows it when the file is renamed or moved.</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+<li>It is not a backup: the history is on the same disk as your paintings.</li>
+<li>The history stays on one computer. Sending someone a <code>.kra</code> does not send its versions.</li>
+<li>Deleting a painting's file does not delete its versions. Delete them from the panel first.</li>
+<li>Changes to the whole canvas, such as resizing or rotating, store nearly everything again.</li>
+</ul>
+
+</body>
+</html>
